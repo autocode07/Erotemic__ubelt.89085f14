@@ -15,7 +15,7 @@ import six
 import io
 
 
-class TeeStringIO(io.StringIO):
+class TeeStringIO():
     """
     An IO object that writes to itself and another IO stream.
 
